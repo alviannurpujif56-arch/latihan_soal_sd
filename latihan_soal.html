@@ -1,0 +1,2993 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan UAS Kelas 4 SD • TA 2026/2027 (IPAS & Bahasa Inggris)</title>
+    <!-- Google Fonts: Fredoka & Nunito -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-sky: #e0f2fe;
+        --bg-dot: #bae6fd;
+        --primary-blue: #0284c7;
+        --primary-blue-dark: #0369a1;
+        --mint-green: #10b981;
+        --mint-light: #d1fae5;
+        --mint-dark: #047857;
+        --sunny-yellow: #facc15;
+        --sunny-amber: #f59e0b;
+        --soft-orange: #fb923c;
+        --coral-red: #f43f5e;
+        --coral-light: #ffe4e6;
+        --text-dark: #1e293b;
+        --text-muted: #475569;
+        --white: #ffffff;
+        --shadow-card: 0 10px 25px -5px rgba(2, 132, 199, 0.16);
+        --shadow-3d: 0 5px 0 rgba(15, 23, 42, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      body {
+        font-family:
+          "Nunito",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background-color: var(--bg-sky);
+        background-image:
+          radial-gradient(var(--bg-dot) 2.2px, transparent 2.2px),
+          radial-gradient(var(--bg-dot) 2.2px, var(--bg-sky) 2.2px);
+        background-size: 40px 40px;
+        background-position:
+          0 0,
+          20px 20px;
+        color: var(--text-dark);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        line-height: 1.5;
+        overflow-x: hidden;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-display {
+        font-family: "Fredoka", cursive, sans-serif;
+      }
+
+      /* Header */
+      header {
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 4px solid #bae6fd;
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        padding: 0.75rem 1rem;
+      }
+
+      .header-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        cursor: pointer;
+      }
+
+      .brand-logo {
+        width: 46px;
+        height: 46px;
+        background: linear-gradient(135deg, #fde047, #f59e0b);
+        border: 2.5px solid #d97706;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        box-shadow: 0 3px 0 rgba(217, 119, 6, 0.3);
+        transition: transform 0.2s ease;
+      }
+
+      .brand:hover .brand-logo {
+        transform: rotate(-6deg) scale(1.05);
+      }
+
+      .brand-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--primary-blue);
+        line-height: 1.15;
+      }
+
+      .brand-sub {
+        font-size: 0.72rem;
+        font-weight: 800;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .icon-btn {
+        background: #f0f9ff;
+        border: 2px solid #bae6fd;
+        color: var(--primary-blue);
+        border-radius: 14px;
+        padding: 0.5rem 0.85rem;
+        font-family: "Nunito", sans-serif;
+        font-weight: 800;
+        font-size: 0.88rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        transition: all 0.15s ease;
+      }
+
+      .icon-btn:hover {
+        background: #e0f2fe;
+      }
+
+      .icon-btn.home-btn {
+        background: #fef3c7;
+        border-color: #fcd34d;
+        color: #92400e;
+      }
+
+      .icon-btn.home-btn:hover {
+        background: #fde68a;
+      }
+
+      /* Main Container */
+      main {
+        flex-grow: 1;
+        width: 100%;
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 1.25rem 1rem 2rem;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      /* Animations */
+      @keyframes popIn {
+        0% {
+          opacity: 0;
+          transform: scale(0.95) translateY(8px);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+
+      .animate-pop {
+        animation: popIn 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-7px);
+        }
+      }
+
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes shake {
+        0%,
+        100% {
+          transform: translateX(0);
+        }
+        20%,
+        60% {
+          transform: translateX(-6px);
+        }
+        40%,
+        80% {
+          transform: translateX(6px);
+        }
+      }
+
+      .animate-shake {
+        animation: shake 0.38s ease-in-out;
+      }
+
+      /* 3D Playful Button */
+      .btn-3d {
+        transition:
+          transform 0.12s ease,
+          box-shadow 0.12s ease,
+          background-color 0.15s ease;
+        box-shadow: var(--shadow-3d);
+      }
+
+      .btn-3d:active:not(:disabled) {
+        transform: translateY(4px);
+        box-shadow: 0 1px 0 rgba(15, 23, 42, 0.16);
+      }
+
+      /* ================= HOME VIEW ================= */
+      .hero-banner {
+        background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+        border-radius: 28px;
+        border: 4px solid #ffffff;
+        padding: 1.75rem;
+        color: #ffffff;
+        box-shadow: var(--shadow-card);
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-deco-1 {
+        position: absolute;
+        right: -12px;
+        bottom: -18px;
+        font-size: 6.5rem;
+        opacity: 0.16;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      .hero-deco-2 {
+        position: absolute;
+        right: 28px;
+        top: 18px;
+        font-size: 2.5rem;
+        opacity: 0.25;
+        pointer-events: none;
+      }
+
+      .badge-kurikulum {
+        display: inline-block;
+        background: var(--sunny-yellow);
+        color: #0f172a;
+        font-weight: 900;
+        font-size: 0.78rem;
+        padding: 0.3rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 0.65rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+      }
+
+      .hero-title {
+        font-size: clamp(1.55rem, 3.8vw, 2.25rem);
+        font-weight: 700;
+        margin-bottom: 0.45rem;
+        line-height: 1.2;
+      }
+
+      .hero-desc {
+        color: #e0f2fe;
+        font-size: 1rem;
+        font-weight: 600;
+        max-width: 620px;
+        margin-bottom: 1.25rem;
+      }
+
+      .controls-bar {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+        background: rgba(255, 255, 255, 0.16);
+        border: 2px solid rgba(255, 255, 255, 0.32);
+        border-radius: 20px;
+        padding: 0.95rem;
+      }
+
+      @media (min-width: 640px) {
+        .controls-bar {
+          grid-template-columns: 1.4fr 1fr;
+          align-items: center;
+        }
+      }
+
+      .input-group label {
+        display: block;
+        font-size: 0.72rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #e0f2fe;
+        margin-bottom: 0.3rem;
+      }
+
+      .name-input-wrap {
+        display: flex;
+        align-items: center;
+        background: #ffffff;
+        border-radius: 14px;
+        padding: 0.55rem 0.85rem;
+        box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+      }
+
+      .name-input-wrap span {
+        font-size: 1.15rem;
+        margin-right: 0.5rem;
+      }
+
+      .name-input-wrap input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-family: "Nunito", sans-serif;
+        font-size: 0.98rem;
+        font-weight: 800;
+        color: var(--text-dark);
+      }
+
+      .toggle-card {
+        background: rgba(255, 255, 255, 0.95);
+        color: var(--text-dark);
+        border-radius: 14px;
+        padding: 0.65rem 0.9rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .toggle-label-text {
+        font-size: 0.88rem;
+        font-weight: 800;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .switch {
+        position: relative;
+        width: 48px;
+        height: 26px;
+        background: #cbd5e1;
+        border-radius: 999px;
+        transition: background 0.25s;
+        flex-shrink: 0;
+      }
+
+      .switch.active {
+        background: var(--mint-green);
+      }
+
+      .switch::after {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 20px;
+        height: 20px;
+        background: #ffffff;
+        border-radius: 50%;
+        transition: transform 0.25s;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .switch.active::after {
+        transform: translateX(22px);
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .section-heading h3 {
+        font-size: 1.35rem;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+      }
+
+      .pill-info {
+        background: #ffffff;
+        border: 2px solid #bae6fd;
+        color: var(--primary-blue);
+        font-size: 0.8rem;
+        font-weight: 800;
+        padding: 0.3rem 0.85rem;
+        border-radius: 999px;
+      }
+
+      .subject-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      @media (min-width: 720px) {
+        .subject-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .subject-card {
+        background: #ffffff;
+        border-radius: 26px;
+        padding: 1.5rem;
+        text-align: left;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 4px solid #a7f3d0;
+        position: relative;
+      }
+
+      .subject-card.ipas {
+        border-color: #6ee7b7;
+        background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+      }
+
+      .subject-card.ipas:hover {
+        border-color: #10b981;
+      }
+
+      .subject-card.english {
+        border-color: #fdba74;
+        background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+      }
+
+      .subject-card.english:hover {
+        border-color: #f97316;
+      }
+
+      .subject-top {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .subject-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.1rem;
+        flex-shrink: 0;
+      }
+
+      .ipas .subject-icon {
+        background: #d1fae5;
+        border: 2.5px solid #34d399;
+      }
+
+      .english .subject-icon {
+        background: #ffedd5;
+        border: 2.5px solid #fb923c;
+      }
+
+      .subject-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 0.2rem;
+      }
+
+      .ipas .subject-title {
+        color: #065f46;
+      }
+
+      .english .subject-title {
+        color: #9a3412;
+      }
+
+      .subject-book {
+        font-size: 0.78rem;
+        font-weight: 800;
+        color: var(--text-muted);
+      }
+
+      .syllabus-list {
+        list-style: none;
+        background: rgba(255, 255, 255, 0.85);
+        border-radius: 16px;
+        padding: 0.85rem 1rem;
+        margin-bottom: 1.15rem;
+        border: 1.5px solid rgba(0, 0, 0, 0.06);
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #334155;
+      }
+
+      .syllabus-list li {
+        margin-bottom: 0.35rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.45rem;
+      }
+
+      .syllabus-list li:last-child {
+        margin-bottom: 0;
+      }
+
+      .start-cta {
+        width: 100%;
+        padding: 0.85rem 1rem;
+        border-radius: 16px;
+        font-family: "Fredoka", sans-serif;
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: #ffffff;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+      }
+
+      .ipas .start-cta {
+        background: #059669;
+      }
+
+      .english .start-cta {
+        background: #ea580c;
+      }
+
+      /* ================= QUIZ VIEW ================= */
+      .quiz-status-card {
+        background: #ffffff;
+        border-radius: 24px;
+        border: 4px solid #bae6fd;
+        padding: 1rem 1.25rem;
+        box-shadow: var(--shadow-card);
+        margin-bottom: 1rem;
+      }
+
+      .quiz-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.6rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .subject-pill {
+        padding: 0.35rem 0.9rem;
+        border-radius: 999px;
+        font-weight: 800;
+        font-size: 0.88rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .subject-pill.ipas {
+        background: #d1fae5;
+        color: #065f46;
+      }
+
+      .subject-pill.english {
+        background: #ffedd5;
+        color: #9a3412;
+      }
+
+      .student-tag {
+        font-size: 0.85rem;
+        font-weight: 800;
+        color: var(--text-muted);
+        background: #f1f5f9;
+        padding: 0.3rem 0.75rem;
+        border-radius: 999px;
+      }
+
+      .score-badge {
+        background: #fef3c7;
+        border: 2px solid #fcd34d;
+        color: #92400e;
+        font-weight: 900;
+        font-size: 0.88rem;
+        padding: 0.3rem 0.85rem;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .progress-row {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .progress-track {
+        flex-grow: 1;
+        height: 14px;
+        background: #e2e8f0;
+        border-radius: 999px;
+        overflow: hidden;
+        padding: 2px;
+      }
+
+      .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #10b981, #34d399);
+        border-radius: 999px;
+        transition: width 0.4s ease;
+        width: 4%;
+      }
+
+      .q-counter-text {
+        font-weight: 900;
+        font-size: 0.88rem;
+        color: var(--primary-blue);
+        white-space: nowrap;
+      }
+
+      /* Question Grid Drawer */
+      .nav-drawer-toggle {
+        margin-top: 0.75rem;
+        padding-top: 0.65rem;
+        border-top: 2px dashed #e2e8f0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .grid-toggle-btn {
+        background: #f8fafc;
+        border: 2px solid #cbd5e1;
+        color: #334155;
+        font-family: "Nunito", sans-serif;
+        font-weight: 800;
+        font-size: 0.8rem;
+        padding: 0.35rem 0.75rem;
+        border-radius: 12px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .grid-toggle-btn:hover {
+        background: #f1f5f9;
+      }
+
+      .legend-mini {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        font-size: 0.75rem;
+        font-weight: 800;
+        color: var(--text-muted);
+      }
+
+      .dot-ind {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 3px;
+      }
+
+      .number-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+        gap: 0.45rem;
+        margin-top: 0.75rem;
+        padding: 0.75rem;
+        background: #f8fafc;
+        border-radius: 16px;
+        border: 2px solid #e2e8f0;
+      }
+
+      .num-btn {
+        height: 38px;
+        border-radius: 10px;
+        border: 2px solid #cbd5e1;
+        background: #ffffff;
+        font-family: "Fredoka", sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #475569;
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+
+      .num-btn:hover {
+        border-color: var(--primary-blue);
+      }
+
+      .num-btn.current {
+        border-color: var(--primary-blue);
+        box-shadow: 0 0 0 2.5px rgba(2, 132, 199, 0.25);
+        font-weight: 700;
+        color: var(--primary-blue);
+      }
+
+      .num-btn.answered-correct {
+        background: #10b981;
+        border-color: #059669;
+        color: #ffffff;
+      }
+
+      .num-btn.answered-wrong {
+        background: #f43f5e;
+        border-color: #e11d48;
+        color: #ffffff;
+      }
+
+      /* Question Card */
+      .question-card {
+        background: #ffffff;
+        border-radius: 28px;
+        border: 4px solid #bae6fd;
+        padding: 1.5rem;
+        box-shadow: var(--shadow-card);
+        margin-bottom: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .question-card {
+          padding: 2rem;
+        }
+      }
+
+      .topic-badge {
+        display: inline-block;
+        background: #e0f2fe;
+        color: var(--primary-blue-dark);
+        font-size: 0.78rem;
+        font-weight: 900;
+        padding: 0.35rem 0.85rem;
+        border-radius: 10px;
+        margin-bottom: 0.9rem;
+        letter-spacing: 0.02em;
+      }
+
+      .visual-box {
+        background: #fffbeb;
+        border: 2.5px dashed #fbbf24;
+        border-radius: 18px;
+        padding: 0.95rem 1.1rem;
+        margin-bottom: 1rem;
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: #1e293b;
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+      }
+
+      .visual-emoji {
+        font-size: 2.2rem;
+        flex-shrink: 0;
+        background: #ffffff;
+        width: 54px;
+        height: 54px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+      }
+
+      .question-text {
+        font-size: clamp(1.12rem, 2.5vw, 1.35rem);
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.45;
+        margin-bottom: 1.35rem;
+      }
+
+      .options-list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+
+      .option-btn {
+        width: 100%;
+        text-align: left;
+        background: #f8fafc;
+        border: 2.5px solid #cbd5e1;
+        border-radius: 18px;
+        padding: 0.9rem 1.1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+        cursor: pointer;
+        font-family: "Nunito", sans-serif;
+      }
+
+      .option-btn:hover:not(:disabled) {
+        background: #f0f9ff;
+        border-color: #38bdf8;
+      }
+
+      .option-letter {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        background: #ffffff;
+        border: 2px solid #cbd5e1;
+        font-family: "Fredoka", sans-serif;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #334155;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .option-btn:hover:not(:disabled) .option-letter {
+        border-color: var(--primary-blue);
+        color: var(--primary-blue);
+      }
+
+      .option-text {
+        font-size: 1.02rem;
+        font-weight: 800;
+        color: #1e293b;
+        line-height: 1.35;
+      }
+
+      /* Answered States */
+      .option-btn.opt-correct {
+        background: #d1fae5;
+        border-color: #10b981;
+        box-shadow: 0 4px 0 rgba(16, 185, 129, 0.25);
+      }
+
+      .option-btn.opt-correct .option-letter {
+        background: #10b981;
+        border-color: #059669;
+        color: #ffffff;
+      }
+
+      .option-btn.opt-wrong {
+        background: #ffe4e6;
+        border-color: #f43f5e;
+        box-shadow: 0 4px 0 rgba(244, 63, 94, 0.22);
+      }
+
+      .option-btn.opt-wrong .option-letter {
+        background: #f43f5e;
+        border-color: #e11d48;
+        color: #ffffff;
+      }
+
+      .option-btn.opt-dimmed {
+        opacity: 0.58;
+        box-shadow: none;
+      }
+
+      /* Instant Feedback Box */
+      .feedback-card {
+        border-radius: 26px;
+        padding: 1.35rem;
+        border: 4px solid #34d399;
+        background: #ecfdf5;
+        box-shadow: var(--shadow-card);
+        margin-bottom: 1.5rem;
+      }
+
+      .feedback-card.wrong-state {
+        border-color: #fbbf24;
+        background: #fffbeb;
+      }
+
+      .feedback-header {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        margin-bottom: 0.85rem;
+      }
+
+      .feedback-emoji {
+        width: 50px;
+        height: 50px;
+        border-radius: 16px;
+        background: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.65rem;
+        flex-shrink: 0;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+      }
+
+      .feedback-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #065f46;
+      }
+
+      .wrong-state .feedback-title {
+        color: #92400e;
+      }
+
+      .feedback-sub {
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: #047857;
+      }
+
+      .wrong-state .feedback-sub {
+        color: #b45309;
+      }
+
+      .explanation-box {
+        background: rgba(255, 255, 255, 0.92);
+        border-radius: 16px;
+        padding: 0.95rem 1.1rem;
+        border: 1.5px solid rgba(0, 0, 0, 0.06);
+      }
+
+      .explanation-label {
+        font-size: 0.75rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--text-muted);
+        margin-bottom: 0.25rem;
+      }
+
+      .explanation-text {
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: #1e293b;
+        line-height: 1.48;
+      }
+
+      .quiz-nav-actions {
+        margin-top: 1.1rem;
+        display: flex;
+        justify-content: flex-end;
+        gap: 0.75rem;
+      }
+
+      .next-btn {
+        background: var(--primary-blue);
+        color: #ffffff;
+        border: none;
+        border-radius: 16px;
+        padding: 0.85rem 1.6rem;
+        font-family: "Fredoka", sans-serif;
+        font-size: 1.08rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .next-btn:hover {
+        background: var(--primary-blue-dark);
+      }
+
+      /* ================= RESULT VIEW ================= */
+      .result-card {
+        background: #ffffff;
+        border-radius: 30px;
+        border: 4px solid #fcd34d;
+        padding: 1.75rem 1.25rem;
+        box-shadow: var(--shadow-card);
+        text-align: center;
+      }
+
+      @media (min-width: 640px) {
+        .result-card {
+          padding: 2.25rem;
+        }
+      }
+
+      .rapor-ribbon {
+        display: inline-block;
+        background: #fef3c7;
+        border: 2px solid #fbbf24;
+        color: #92400e;
+        font-weight: 900;
+        font-size: 0.8rem;
+        padding: 0.35rem 1rem;
+        border-radius: 999px;
+        margin-bottom: 1rem;
+      }
+
+      .trophy-circle {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 0.9rem;
+        background: linear-gradient(180deg, #fde047, #f59e0b);
+        border: 4px solid #ffffff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3.1rem;
+        box-shadow: 0 8px 20px rgba(245, 158, 11, 0.32);
+      }
+
+      .result-student {
+        font-size: 1.7rem;
+        color: #0f172a;
+        margin-bottom: 0.2rem;
+      }
+
+      .result-subject {
+        font-size: 0.95rem;
+        font-weight: 800;
+        color: var(--primary-blue);
+        margin-bottom: 1.25rem;
+      }
+
+      .score-showcase {
+        max-width: 260px;
+        margin: 0 auto 1.25rem;
+        background: #f0f9ff;
+        border: 4px solid #bae6fd;
+        border-radius: 24px;
+        padding: 1rem;
+      }
+
+      .score-showcase-label {
+        font-size: 0.75rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        color: var(--text-muted);
+      }
+
+      .score-showcase-num {
+        font-family: "Fredoka", sans-serif;
+        font-size: 3.6rem;
+        font-weight: 700;
+        color: var(--primary-blue);
+        line-height: 1.05;
+        margin: 0.15rem 0;
+      }
+
+      .stats-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.85rem;
+        max-width: 420px;
+        margin: 0 auto 1.35rem;
+      }
+
+      .stat-box {
+        border-radius: 18px;
+        padding: 0.85rem;
+      }
+
+      .stat-box.correct {
+        background: #ecfdf5;
+        border: 2.5px solid #6ee7b7;
+        color: #065f46;
+      }
+
+      .stat-box.wrong {
+        background: #fff1f2;
+        border: 2.5px solid #fda4af;
+        color: #9f1239;
+      }
+
+      .stat-num {
+        font-family: "Fredoka", sans-serif;
+        font-size: 1.65rem;
+        font-weight: 700;
+      }
+
+      .stat-label {
+        font-size: 0.75rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .motivation-banner {
+        max-width: 560px;
+        margin: 0 auto 1.65rem;
+        background: #fffbeb;
+        border: 2.5px solid #fcd34d;
+        border-radius: 20px;
+        padding: 1rem 1.25rem;
+      }
+
+      .motivation-banner h4 {
+        font-size: 1.15rem;
+        color: #92400e;
+        margin-bottom: 0.25rem;
+      }
+
+      .motivation-banner p {
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: #334155;
+      }
+
+      /* Topic Analysis Section */
+      .topic-analysis-wrap {
+        max-width: 620px;
+        margin: 0 auto 1.75rem;
+        text-align: left;
+        background: #f8fafc;
+        border: 2.5px solid #e2e8f0;
+        border-radius: 22px;
+        padding: 1.15rem 1.25rem;
+      }
+
+      .topic-analysis-title {
+        font-size: 1.05rem;
+        color: #0f172a;
+        margin-bottom: 0.85rem;
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+      }
+
+      .topic-row {
+        margin-bottom: 0.85rem;
+      }
+
+      .topic-row:last-child {
+        margin-bottom: 0;
+      }
+
+      .topic-row-header {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        font-weight: 800;
+        margin-bottom: 0.3rem;
+        color: #334155;
+      }
+
+      .topic-bar-bg {
+        height: 10px;
+        background: #e2e8f0;
+        border-radius: 999px;
+        overflow: hidden;
+      }
+
+      .topic-bar-fill {
+        height: 100%;
+        border-radius: 999px;
+        transition: width 0.5s ease;
+      }
+
+      .result-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.85rem;
+      }
+
+      .action-btn {
+        border: none;
+        border-radius: 16px;
+        padding: 0.9rem 1.5rem;
+        font-family: "Fredoka", sans-serif;
+        font-size: 1.05rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .action-btn.retry {
+        background: var(--sunny-yellow);
+        color: #0f172a;
+        border: 2px solid #eab308;
+      }
+
+      .action-btn.home {
+        background: var(--primary-blue);
+        color: #ffffff;
+        border: 2px solid var(--primary-blue-dark);
+      }
+
+      /* Confetti Canvas */
+      #confettiCanvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 99;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Header -->
+    <header>
+      <div class="header-inner">
+        <div class="brand" onclick="goHome()">
+          <div class="brand-logo">🎓</div>
+          <div>
+            <div class="brand-title">Petualangan Belajar</div>
+            <div class="brand-sub">Kelas 4 SD • Kurikulum Merdeka</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button
+            id="muteBtn"
+            class="icon-btn"
+            onclick="toggleMute()"
+            title="Suara Efek"
+          >
+            <span id="muteIcon">🔊</span>
+            <span id="muteText">Suara</span>
+          </button>
+          <button
+            id="homeNavBtn"
+            class="icon-btn home-btn hidden"
+            onclick="goHome()"
+          >
+            <span>🏠</span>
+            <span>Beranda</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== 1. HALAMAN BERANDA ==================== -->
+      <section id="homeView" class="animate-pop">
+        <div class="hero-banner">
+          <div class="hero-deco-1">📚</div>
+          <div class="hero-deco-2 animate-float">✨</div>
+          <span class="badge-kurikulum"
+            >📘 Buku Edisi Revisi Kemendikdasmen</span
+          >
+          <h1 class="hero-title">
+            Latihan UAS Kelas 4 SD • TA 2026/2027 (Semester 1)
+          </h1>
+          <p class="hero-desc">
+            Ayo berlatih mengerjakan 25 soal pilihan ganda IPAS dan Bahasa
+            Inggris lengkap dengan pembahasan singkat agar siap meraih nilai
+            terbaik!
+          </p>
+
+          <div class="controls-bar">
+            <div class="input-group">
+              <label for="studentNameInput"
+                >Nama Lengkap / Panggilan Siswa (Opsional)</label
+              >
+              <div class="name-input-wrap">
+                <span>✏️</span>
+                <input
+                  type="text"
+                  id="studentNameInput"
+                  placeholder="Default: Juara Kelas 4"
+                  maxlength="30"
+                />
+              </div>
+            </div>
+
+            <div class="toggle-card" onclick="toggleShuffleOption()">
+              <span class="toggle-label-text">🔀 Acak Urutan Soal</span>
+              <div id="shuffleSwitch" class="switch active"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h3>🎯 Pilih Mata Pelajaran</h3>
+          <span class="pill-info">25 Soal Pilihan Ganda / Mapel</span>
+        </div>
+
+        <div class="subject-grid">
+          <!-- Kartu IPAS -->
+          <div class="subject-card ipas btn-3d" onclick="startQuiz('ipas')">
+            <div>
+              <div class="subject-top">
+                <div class="subject-icon">🌱</div>
+                <div>
+                  <h2 class="subject-title">IPAS</h2>
+                  <div class="subject-book">
+                    Ilmu Pengetahuan Alam & Sosial • 25 Soal
+                  </div>
+                </div>
+              </div>
+              <ul class="syllabus-list">
+                <li>
+                  <span>⚡</span> <strong>Bab 1:</strong> Mengubah Bentuk Energi
+                  & Fotosintesis
+                </li>
+                <li>
+                  <span>🧲</span> <strong>Bab 2:</strong> Gaya di Sekitar Kita
+                  (Otot, Gesek, Magnet, Gravitasi)
+                </li>
+                <li>
+                  <span>🗺️</span> <strong>Bab 3:</strong> Di Sini Tempat
+                  Tinggalku! (Peta & Bentang Alam)
+                </li>
+                <li>
+                  <span>🌍</span> <strong>Bab 4:</strong> Iklim & Perubahannya
+                  (Musim & Efek Rumah Kaca)
+                </li>
+              </ul>
+            </div>
+            <div class="start-cta">Mulai Latihan IPAS (25 Soal) 🚀</div>
+          </div>
+
+          <!-- Kartu Bahasa Inggris -->
+          <div
+            class="subject-card english btn-3d"
+            onclick="startQuiz('english')"
+          >
+            <div>
+              <div class="subject-top">
+                <div class="subject-icon">🔤</div>
+                <div>
+                  <h2 class="subject-title">Bahasa Inggris</h2>
+                  <div class="subject-book">
+                    My Next Words Grade 4 • 25 Soal
+                  </div>
+                </div>
+              </div>
+              <ul class="syllabus-list">
+                <li>
+                  <span>🏃</span> <strong>Unit 1–2:</strong> What Are You Doing?
+                  & Angka 50–100
+                </li>
+                <li>
+                  <span>🏠</span> <strong>Unit 3–4:</strong> Ruangan Rumah,
+                  Preposisi & Aktivitas
+                </li>
+                <li>
+                  <span>🛋️</span> <strong>Unit 5–6:</strong> Benda di Kamar,
+                  Ruang Tamu, Dapur & Kamar Mandi
+                </li>
+                <li>
+                  <span>🍳</span> <strong>Unit 7:</strong> Penggunaan Can &
+                  Can't di Rumah
+                </li>
+              </ul>
+            </div>
+            <div class="start-cta">Mulai Latihan English (25 Soal) 🚀</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. HALAMAN KUIS INTERAKTIF ==================== -->
+      <section id="quizView" class="hidden">
+        <!-- Status Header Kuis -->
+        <div class="quiz-status-card">
+          <div class="quiz-meta-row">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+              "
+            >
+              <span id="quizSubjectPill" class="subject-pill ipas"
+                >🌱 IPAS</span
+              >
+              <span id="quizStudentTag" class="student-tag"
+                >👤 Juara Kelas 4</span
+              >
+            </div>
+            <div class="score-badge">
+              <span>⭐</span>
+              <span>Skor: <span id="liveScore">0</span></span>
+            </div>
+          </div>
+
+          <div class="progress-row">
+            <div class="progress-track">
+              <div id="quizProgressFill" class="progress-fill"></div>
+            </div>
+            <span id="quizCounterText" class="q-counter-text">1 / 25</span>
+          </div>
+
+          <div class="nav-drawer-toggle">
+            <button
+              type="button"
+              class="grid-toggle-btn"
+              onclick="toggleNumberGrid()"
+            >
+              <span>🔢</span>
+              <span id="gridToggleLabel">Tampilkan Nomor Soal (1–25)</span>
+            </button>
+            <div class="legend-mini">
+              <span
+                ><i class="dot-ind" style="background: #10b981"></i>Benar</span
+              >
+              <span
+                ><i class="dot-ind" style="background: #f43f5e"></i>Salah</span
+              >
+              <span
+                ><i class="dot-ind" style="background: #cbd5e1"></i>Belum</span
+              >
+            </div>
+          </div>
+
+          <!-- Grid Nomor Soal 1-25 -->
+          <div id="questionNumberGrid" class="number-grid hidden"></div>
+        </div>
+
+        <!-- Kartu Soal -->
+        <div id="questionCard" class="question-card animate-pop">
+          <div id="questionTopicBadge" class="topic-badge">
+            Bab 1 • Mengubah Bentuk Energi
+          </div>
+
+          <!-- Kotak Visual / Ilustrasi Pendukung (Opsional per soal) -->
+          <div id="questionVisualBox" class="visual-box hidden">
+            <div id="questionVisualEmoji" class="visual-emoji">🧭</div>
+            <div id="questionVisualText">Keterangan ilustrasi</div>
+          </div>
+
+          <h2 id="questionText" class="question-text">Teks pertanyaan...</h2>
+
+          <div id="optionsContainer" class="options-list"></div>
+        </div>
+
+        <!-- Kotak Umpan Balik Langsung & Pembahasan -->
+        <div id="feedbackCard" class="feedback-card hidden animate-pop">
+          <div class="feedback-header">
+            <div id="feedbackEmoji" class="feedback-emoji">🎉</div>
+            <div>
+              <h3 id="feedbackTitle" class="feedback-title">
+                Hebat! Jawabanmu Benar!
+              </h3>
+              <p id="feedbackSub" class="feedback-sub">
+                Kamu mendapatkan +4 poin!
+              </p>
+            </div>
+          </div>
+
+          <div class="explanation-box">
+            <div class="explanation-label">💡 Pembahasan Singkat</div>
+            <p id="explanationText" class="explanation-text"></p>
+          </div>
+
+          <div class="quiz-nav-actions">
+            <button
+              type="button"
+              id="nextQuestionBtn"
+              class="next-btn btn-3d"
+              onclick="goToNextQuestion()"
+            >
+              <span id="nextBtnLabel">Soal Berikutnya</span>
+              <span>➡️</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. HALAMAN RAPOR HASIL ==================== -->
+      <section id="resultView" class="hidden animate-pop">
+        <div class="result-card">
+          <div class="rapor-ribbon">
+            📜 RAPOR HASIL SUMATIF AKHIR SEMESTER 1
+          </div>
+          <div id="resultTrophy" class="trophy-circle animate-float">🏆</div>
+          <h2 id="resultStudentName" class="result-student">
+            Selamat, Juara Kelas 4!
+          </h2>
+          <p id="resultSubjectLabel" class="result-subject">
+            Mata Pelajaran: IPAS (25 Soal)
+          </p>
+
+          <div class="score-showcase">
+            <div class="score-showcase-label">Nilai Akhir Kamu</div>
+            <div id="resultFinalScore" class="score-showcase-num">100</div>
+            <div style="font-size: 0.75rem; font-weight: 800; color: #64748b">
+              (Jumlah Benar × 4)
+            </div>
+          </div>
+
+          <div class="stats-pair">
+            <div class="stat-box correct">
+              <div id="resultCorrectCount" class="stat-num">25</div>
+              <div class="stat-label">✅ Jawaban Benar</div>
+            </div>
+            <div class="stat-box wrong">
+              <div id="resultWrongCount" class="stat-num">0</div>
+              <div class="stat-label">❌ Jawaban Salah</div>
+            </div>
+          </div>
+
+          <div class="motivation-banner">
+            <h4 id="resultPredicate">🌟 Predikat: Sangat Baik (Istimewa)</h4>
+            <p id="resultMessage">
+              Luar biasa! Kamu sudah menguasai materi Semester 1 dengan sangat
+              baik.
+            </p>
+          </div>
+
+          <!-- Rekap Analisis Per Topik / Bab -->
+          <div class="topic-analysis-wrap">
+            <h3 class="topic-analysis-title">
+              📊 Rekap Penguasaan Materi Per Bab / Unit
+            </h3>
+            <div id="topicBreakdownContainer"></div>
+          </div>
+
+          <div class="result-buttons">
+            <button
+              type="button"
+              class="action-btn retry btn-3d"
+              onclick="retrySubject()"
+            >
+              <span>🔄</span>
+              <span>Ulangi Mata Pelajaran Ini</span>
+            </button>
+            <button
+              type="button"
+              class="action-btn home btn-3d"
+              onclick="goHome()"
+            >
+              <span>📚</span>
+              <span>Pilih Mata Pelajaran Lain</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Latihan UAS Kelas 4 SD • TA 2026/2027 • Kurikulum Merdeka (Buku Edisi
+      Revisi Kemendikdasmen)
+    </footer>
+
+    <script>
+      /* =====================================================================
+           1. WEB AUDIO API SOUND EFFECTS (Tanpa File Eksternal)
+           ===================================================================== */
+      let isMuted = false;
+      let audioCtx = null;
+
+      function getAudioContext() {
+        if (!audioCtx) {
+          const AudioContextClass =
+            window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            audioCtx = new AudioContextClass();
+          }
+        }
+        if (audioCtx && audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      }
+
+      function toggleMute() {
+        isMuted = !isMuted;
+        document.getElementById("muteIcon").textContent = isMuted ? "🔇" : "🔊";
+        document.getElementById("muteText").textContent = isMuted
+          ? "Mati"
+          : "Suara";
+        if (!isMuted) playSound("click");
+      }
+
+      function playSound(type) {
+        if (isMuted) return;
+        try {
+          const ctx = getAudioContext();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+
+          if (type === "click") {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(520, now);
+            osc.frequency.exponentialRampToValueAtTime(680, now + 0.06);
+            gain.gain.setValueAtTime(0.08, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.07);
+          } else if (type === "correct") {
+            const notes = [523.25, 659.25, 783.99, 1046.5]; // C5, E5, G5, C6
+            notes.forEach((freq, i) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = "triangle";
+              osc.frequency.setValueAtTime(freq, now + i * 0.07);
+              gain.gain.setValueAtTime(0.11, now + i * 0.07);
+              gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                now + i * 0.07 + 0.22,
+              );
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + i * 0.07);
+              osc.stop(now + i * 0.07 + 0.22);
+            });
+          } else if (type === "wrong") {
+            const notes = [310, 260];
+            notes.forEach((freq, i) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = "sawtooth";
+              osc.frequency.setValueAtTime(freq, now + i * 0.12);
+              gain.gain.setValueAtTime(0.06, now + i * 0.12);
+              gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                now + i * 0.12 + 0.18,
+              );
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + i * 0.12);
+              osc.stop(now + i * 0.12 + 0.18);
+            });
+          } else if (type === "celebrate") {
+            const fanfare = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+            const times = [0, 0.1, 0.2, 0.32, 0.48, 0.62];
+            fanfare.forEach((freq, i) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = "triangle";
+              osc.frequency.setValueAtTime(freq, now + times[i]);
+              gain.gain.setValueAtTime(0.12, now + times[i]);
+              gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                now + times[i] + 0.28,
+              );
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + times[i]);
+              osc.stop(now + times[i] + 0.28);
+            });
+          }
+        } catch (e) {
+          // Abaikan jika browser membatasi audio
+        }
+      }
+
+      /* =====================================================================
+           2. BANK SOAL LENGKAP: 25 IPAS + 25 BAHASA INGGRIS (KURIKULUM REVISI)
+           ===================================================================== */
+      const QUESTION_BANK = {
+        ipas: [
+          // BAB 1: Mengubah Bentuk Energi & Fotosintesis (7 Soal)
+          {
+            id: "ipas-1",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Mengubah Bentuk Energi",
+            visualEmoji: "🌬️",
+            visualText:
+              "Alat elektronik rumah tangga yang menggunakan colokan listrik.",
+            question:
+              "Saat kipas angin dihubungkan ke sumber listrik dan dinyalakan, perubahan bentuk energi yang terjadi adalah ...",
+            options: [
+              "Energi listrik menjadi energi panas",
+              "Energi listrik menjadi energi gerak",
+              "Energi gerak menjadi energi listrik",
+              "Energi kimia menjadi energi cahaya",
+            ],
+            answer: 1,
+            explanation:
+              "Kipas angin menggunakan energi listrik untuk memutar baling-baling sehingga menghasilkan energi gerak (angin).",
+          },
+          {
+            id: "ipas-2",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Mengubah Bentuk Energi",
+            visualEmoji: "👔",
+            visualText: "Ibu merapikan seragam sekolah yang kusut.",
+            question:
+              "Alat rumah tangga berikut yang mengubah energi listrik menjadi energi panas untuk merapikan pakaian adalah ...",
+            options: ["Blender", "Televisi", "Setrika listrik", "Mesin cuci"],
+            answer: 2,
+            explanation:
+              "Setrika listrik memiliki elemen pemanas yang mengubah energi listrik menjadi energi panas untuk menghaluskan pakaian.",
+          },
+          {
+            id: "ipas-3",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Mengubah Bentuk Energi",
+            visualEmoji: "☀️",
+            visualText:
+              "Lempengan biru di atap rumah yang menyerap sinar matahari.",
+            question:
+              "Panel surya yang dipasang di atap rumah bekerja dengan cara mengubah energi cahaya matahari menjadi ...",
+            options: [
+              "Energi listrik",
+              "Energi bunyi",
+              "Energi otot",
+              "Energi pegas",
+            ],
+            answer: 0,
+            explanation:
+              "Panel surya menangkap cahaya matahari dan mengubahnya menjadi energi listrik yang ramah lingkungan.",
+          },
+          {
+            id: "ipas-4",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Mengubah Bentuk Energi",
+            visualEmoji: "🏹",
+            visualText:
+              "Karet ketapel atau busur panah ditarik sebelum dilepaskan.",
+            question:
+              "Ketika anak panah ditarik pada busurnya sebelum dilepaskan, energi yang tersimpan pada busur yang melengkung disebut ...",
+            options: [
+              "Energi cahaya",
+              "Energi panas",
+              "Energi potensial",
+              "Energi bunyi",
+            ],
+            answer: 2,
+            explanation:
+              "Energi potensial adalah energi yang tersimpan pada suatu benda karena posisi atau keadaannya (seperti pegas/busur yang diregangkan atau benda di ketinggian).",
+          },
+          {
+            id: "ipas-5",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Mengubah Bentuk Energi",
+            visualEmoji: "🔦",
+            visualText: "Senter menyala menggunakan baterai di dalamnya.",
+            question:
+              "Urutan perubahan bentuk energi yang terjadi saat lampu senter baterai dinyalakan adalah ...",
+            options: [
+              "Energi cahaya → energi listrik → energi kimia",
+              "Energi kimia → energi listrik → energi cahaya",
+              "Energi gerak → energi panas → energi cahaya",
+              "Energi listrik → energi kimia → energi bunyi",
+            ],
+            answer: 1,
+            explanation:
+              "Baterai menyimpan energi kimia. Saat senter dinyalakan, energi kimia berubah menjadi energi listrik lalu menyalakan lampu (energi cahaya).",
+          },
+          {
+            id: "ipas-6",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Fotosintesis Tumbuhan",
+            visualEmoji: "🌿",
+            visualText: "Proses memasak makanan pada daun tumbuhan hijau.",
+            question:
+              "Bahan-bahan yang dibutuhkan tumbuhan hijau untuk melakukan proses fotosintesis adalah ...",
+            options: [
+              "Oksigen, gula, dan tanah",
+              "Cahaya matahari, air, dan karbon dioksida",
+              "Karbohidrat, oksigen, dan angin",
+              "Air hujan, pupuk, dan oksigen",
+            ],
+            answer: 1,
+            explanation:
+              "Tumbuhan memerlukan cahaya matahari, air (dari akar), dan gas karbon dioksida (dari udara) untuk berfotosintesis di daun.",
+          },
+          {
+            id: "ipas-7",
+            chapter: "Bab 1 • Mengubah Bentuk Energi",
+            topicLabel: "Bab 1 • Fotosintesis Tumbuhan",
+            visualEmoji: "🍃",
+            visualText:
+              "Hasil fotosintesis yang sangat bermanfaat bagi manusia dan hewan.",
+            question:
+              "Selain menghasilkan karbohidrat (glukosa) sebagai cadangan makanan, proses fotosintesis juga menghasilkan gas ... yang dibutuhkan makhluk hidup untuk bernapas.",
+            options: ["Karbon dioksida", "Nitrogen", "Oksigen", "Uap air"],
+            answer: 2,
+            explanation:
+              "Fotosintesis menghasilkan karbohidrat untuk tumbuhan dan melepaskan gas oksigen (O₂) ke udara untuk pernapasan manusia dan hewan.",
+          },
+
+          // BAB 2: Gaya di Sekitar Kita (6 Soal)
+          {
+            id: "ipas-8",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Pengaruh Gaya",
+            visualEmoji: "⚽",
+            visualText:
+              "Kiper menangkap bola yang melaju kencang ke arah gawang.",
+            question:
+              "Seorang penjaga gawang menangkap bola yang ditendang ke arahnya hingga bola tersebut berhenti. Peristiwa ini membuktikan bahwa gaya dapat ...",
+            options: [
+              "Mengubah bentuk benda",
+              "Mengubah benda diam menjadi bergerak",
+              "Mengubah benda bergerak menjadi diam",
+              "Mengubah warna benda",
+            ],
+            answer: 2,
+            explanation:
+              "Bola yang semula bergerak cepat menjadi berhenti saat ditangkap kiper. Ini menunjukkan gaya menghentikan gerak benda.",
+          },
+          {
+            id: "ipas-9",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Gaya Gesek",
+            visualEmoji: "🚲",
+            visualText:
+              "Permukaan ban sepeda dan sepatu bola memiliki alur/gerigi.",
+            question:
+              "Permukaan ban sepeda dan motor dibuat beralur kasar dengan tujuan untuk ...",
+            options: [
+              "Memperkecil gaya gesek agar melaju sangat cepat",
+              "Memperbesar gaya gesek agar ban tidak mudah tergelincir di jalan licin",
+              "Mengurangi berat kendaraan",
+              "Membuat suara ban lebih nyaring",
+            ],
+            answer: 1,
+            explanation:
+              "Alur pada ban memperbesar gaya gesek dengan permukaan jalan sehingga kendaraan tidak slip atau tergelincir.",
+          },
+          {
+            id: "ipas-10",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Gaya Gesek",
+            visualEmoji: "🛢️",
+            visualText:
+              "Rantai sepeda yang berkarat dan berbunyi diberi minyak pelumas.",
+            question:
+              "Pemberian oli atau pelumas pada rantai sepeda bertujuan untuk ... sehingga rantai tidak cepat aus dan lebih ringan dikayuh.",
+            options: [
+              "Memperbesar gaya gesek",
+              "Memperkecil gaya gesek",
+              "Menambah gaya magnet",
+              "Menghilangkan gaya gravitasi",
+            ],
+            answer: 1,
+            explanation:
+              "Pelumas membuat permukaan rantai dan gir menjadi licin sehingga gaya gesek berkurang dan tidak mudah rusak.",
+          },
+          {
+            id: "ipas-11",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Gaya Magnet",
+            visualEmoji: "🧲",
+            visualText: "Dua batang magnet didekatkan pada ujung-ujungnya.",
+            question:
+              "Jika kutub Utara (U) sebuah magnet didekatkan dengan kutub Utara (U) magnet lainnya, maka yang akan terjadi adalah ...",
+            options: [
+              "Tarik-menarik dengan kuat",
+              "Tolak-menolak",
+              "Menempel lalu jatuh",
+              "Tidak terjadi reaksi apa pun",
+            ],
+            answer: 1,
+            explanation:
+              "Sifat magnet: kutub yang senama (Utara-Utara atau Selatan-Selatan) jika didekatkan akan saling tolak-menolak.",
+          },
+          {
+            id: "ipas-12",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Gaya Magnet",
+            visualEmoji: "📎",
+            visualText: "Mengelompokkan benda magnetis dan nonmagnetis.",
+            question:
+              "Kelompok benda berikut yang seluruhnya dapat ditarik oleh magnet (benda magnetis) adalah ...",
+            options: [
+              "Paku besi, jarum jahit, dan penjepit kertas logam",
+              "Penghapus karet, penggaris plastik, dan pensil kayu",
+              "Sendok plastik, daun kering, dan kertas",
+              "Kaca jendela, batu kerikil, dan kain",
+            ],
+            answer: 0,
+            explanation:
+              "Benda magnetis terbuat dari logam tertentu seperti besi, baja, dan nikel, contohnya paku, jarum, dan klip kertas logam.",
+          },
+          {
+            id: "ipas-13",
+            chapter: "Bab 2 • Gaya di Sekitar Kita",
+            topicLabel: "Bab 2 • Gaya Gravitasi",
+            visualEmoji: "🍎",
+            visualText:
+              "Buah mangga yang sudah matang jatuh dari pohonnya ke tanah.",
+            question:
+              "Buah yang jatuh dari pohon selalu bergerak menuju ke bawah (permukaan tanah) karena adanya pengaruh ...",
+            options: [
+              "Gaya pegas",
+              "Gaya listrik statis",
+              "Gaya gravitasi bumi",
+              "Gaya otot",
+            ],
+            answer: 2,
+            explanation:
+              "Gaya gravitasi bumi adalah gaya tarik bumi yang menarik semua benda menuju pusat bumi (ke bawah).",
+          },
+
+          // BAB 3: Di Sini Tempat Tinggalku! (6 Soal)
+          {
+            id: "ipas-14",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Membaca Peta",
+            visualEmoji: "🗺️",
+            visualText:
+              "Komponen-komponen kelengkapan pada sebuah peta wilayah.",
+            question:
+              "Bagian pada peta yang berisi keterangan arti dari berbagai simbol dan warna yang digunakan pada peta disebut ...",
+            options: ["Judul peta", "Legenda", "Skala peta", "Garis tepi"],
+            answer: 1,
+            explanation:
+              "Legenda adalah kotak keterangan yang menjelaskan makna simbol (seperti gambar gunung, bandara, jalan raya) dan warna pada peta.",
+          },
+          {
+            id: "ipas-15",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Simbol Warna Peta",
+            visualEmoji: "🏔️",
+            visualText:
+              "Perhatikan gradasi warna hijau, kuning, cokelat, dan biru pada peta.",
+            question:
+              "Pada peta kenampakan alam, simbol warna hijau umumnya digunakan untuk menggambarkan wilayah ...",
+            options: [
+              "Lautan yang sangat dalam",
+              "Pegunungan tinggi bersalju",
+              "Dataran rendah",
+              "Padang pasir",
+            ],
+            answer: 2,
+            explanation:
+              "Pada peta: biru menunjukkan perairan (laut/danau), hijau menunjukkan dataran rendah, kuning dataran tinggi, dan cokelat pegunungan.",
+          },
+          {
+            id: "ipas-16",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Arah Mata Angin",
+            visualEmoji: "🧭",
+            visualText: "Kompas menunjukkan 8 arah mata angin.",
+            question:
+              "Jika kamu berdiri menghadap ke arah matahari terbit (Timur), maka arah di sebelah kirimu adalah arah ...",
+            options: ["Barat", "Selatan", "Utara", "Tenggara"],
+            answer: 2,
+            explanation:
+              "Jika menghadap Timur (depan), belakang adalah Barat, kanan adalah Selatan, dan kiri adalah Utara.",
+          },
+          {
+            id: "ipas-17",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Bentang Alam",
+            visualEmoji: "🍵",
+            visualText:
+              "Wilayah berudara sejuk dengan ketinggian lebih dari 500 meter di atas permukaan laut.",
+            question:
+              "Penduduk yang tinggal di daerah dataran tinggi berudara sejuk banyak memanfaatkan lahan untuk mata pencaharian sebagai ...",
+            options: [
+              "Nelayan penangkap ikan tuna",
+              "Petani perkebunan teh, kopi, dan sayuran",
+              "Petambak garam",
+              "Pengrajin perahu layar",
+            ],
+            answer: 1,
+            explanation:
+              "Dataran tinggi memiliki suhu sejuk dan tanah subur yang sangat cocok untuk perkebunan teh, kopi, stroberi, dan sayuran.",
+          },
+          {
+            id: "ipas-18",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Bentang Alam",
+            visualEmoji: "🏖️",
+            visualText: "Wilayah perbatasan antara daratan dan lautan.",
+            question:
+              "Selain menangkap ikan, sumber daya alam di daerah pantai juga dimanfaatkan masyarakat untuk membuat ...",
+            options: [
+              "Tambak garam dan budidaya rumput laut",
+              "Perkebunan apel dan teh",
+              "Pertambangan batu bara",
+              "Hutan pinus",
+            ],
+            answer: 0,
+            explanation:
+              "Air laut yang asin dan sinar matahari yang terik di pesisir pantai dimanfaatkan petani untuk membuat garam dan budidaya rumput laut.",
+          },
+          {
+            id: "ipas-19",
+            chapter: "Bab 3 • Di Sini Tempat Tinggalku!",
+            topicLabel: "Bab 3 • Bentang Alam",
+            visualEmoji: "🏙️",
+            visualText:
+              "Wilayah datar dengan ketinggian 0–200 meter di atas permukaan laut.",
+            question:
+              "Sebagian besar kota besar, kawasan industri, dan pusat perkantoran dibangun di daerah dataran rendah karena ...",
+            options: [
+              "Suhunya selalu dingin dan bersalju",
+              "Permukaan tanahnya relatif datar sehingga memudahkan pembangunan dan transportasi",
+              "Tidak pernah turun hujan sepanjang tahun",
+              "Jauh dari permukiman penduduk",
+            ],
+            answer: 1,
+            explanation:
+              "Dataran rendah memiliki permukaan tanah yang landai/datar sehingga mudah dibangun jalan raya, gedung, permukiman, dan lahan pertanian padi.",
+          },
+
+          // BAB 4: Iklim dan Perubahannya (6 Soal)
+          {
+            id: "ipas-20",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Cuaca dan Iklim",
+            visualEmoji: "🌦️",
+            visualText:
+              "Membandingkan keadaan udara harian dengan pola rata-rata tahunan.",
+            question:
+              "Perbedaan utama antara cuaca dan iklim terletak pada ...",
+            options: [
+              "Cuaca terjadi di malam hari, sedangkan iklim di siang hari",
+              "Cuaca mencakup wilayah sangat luas, sedangkan iklim sangat sempit",
+              "Cuaca berlangsung dalam waktu singkat (harian), sedangkan iklim merupakan rata-rata keadaan cuaca dalam waktu lama (bertahun-tahun)",
+              "Cuaca tidak pernah berubah, sedangkan iklim berubah setiap jam",
+            ],
+            answer: 2,
+            explanation:
+              "Cuaca adalah keadaan udara pada suatu tempat dalam waktu singkat (pagi cerah, sore hujan), sedangkan iklim diamati dalam jangka waktu puluhan tahun.",
+          },
+          {
+            id: "ipas-21",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Iklim di Indonesia",
+            visualEmoji: "🌴",
+            visualText:
+              "Indonesia terletak di sekitar garis khatulistiwa (ekuator).",
+            question:
+              "Karena terletak di garis khatulistiwa, Indonesia memiliki iklim tropis yang menyebabkan wilayah kita mengalami dua musim utama, yaitu ...",
+            options: [
+              "Musim semi dan musim gugur",
+              "Musim hujan dan musim kemarau",
+              "Musim dingin dan musim panas",
+              "Musim salju dan musim semi",
+            ],
+            answer: 1,
+            explanation:
+              "Negara beriklim tropis seperti Indonesia hanya memiliki dua musim, yaitu musim hujan dan musim kemarau.",
+          },
+          {
+            id: "ipas-22",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Efek Rumah Kaca",
+            visualEmoji: "🏭",
+            visualText:
+              "Asap kendaraan bermotor dan cerobong pabrik meningkat setiap tahun.",
+            question:
+              "Meningkatnya gas rumah kaca seperti karbon dioksida (CO₂) di atmosfer menyebabkan panas matahari terperangkap di bumi. Peristiwa ini disebut ...",
+            options: [
+              "Hujan buatan",
+              "Efek rumah kaca yang memicu pemanasan global",
+              "Gerhana matahari total",
+              "Angin darat dan angin laut",
+            ],
+            answer: 1,
+            explanation:
+              "Gas rumah kaca yang berlebihan menahan panas matahari agar tidak memantul kembali ke angkasa, sehingga suhu bumi meningkat (pemanasan global).",
+          },
+          {
+            id: "ipas-23",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Dampak Perubahan Iklim",
+            visualEmoji: "🧊",
+            visualText:
+              "Suhu rata-rata bumi terus menghangat dari tahun ke tahun.",
+            question:
+              "Salah satu dampak serius dari pemanasan global dan perubahan iklim bagi bumi adalah ...",
+            options: [
+              "Mencairnya es di kutub sehingga permukaan air laut naik",
+              "Berkurangnya jumlah air laut secara drastis",
+              "Semua musim berubah menjadi musim salju",
+              "Udara di perkotaan menjadi semakin dingin",
+            ],
+            answer: 0,
+            explanation:
+              "Pemanasan global membuat lapisan es di kutub mencair lebih cepat, yang berdampak pada naiknya permukaan air laut dan cuaca ekstrem.",
+          },
+          {
+            id: "ipas-24",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Mencegah Perubahan Iklim",
+            visualEmoji: "🌳",
+            visualText: "Aksi nyata siswa kelas 4 menjaga kelestarian bumi.",
+            question:
+              "Kegiatan menanam pohon di lingkungan sekolah dan rumah (reboisasi) sangat membantu mengurangi pemanasan global karena pohon ...",
+            options: [
+              "Menghasilkan asap karbon dioksida",
+              "Menyerap gas karbon dioksida di udara dan menghasilkan oksigen",
+              "Menyerap semua air hujan hingga kering",
+              "Membuat suhu udara menjadi panas",
+            ],
+            answer: 1,
+            explanation:
+              "Saat berfotosintesis, tumbuhan hijau menyerap karbon dioksida (gas rumah kaca) sehingga udara menjadi lebih bersih dan sejuk.",
+          },
+          {
+            id: "ipas-25",
+            chapter: "Bab 4 • Iklim dan Perubahannya",
+            topicLabel: "Bab 4 • Mitigasi Sehari-hari",
+            visualEmoji: "💡",
+            visualText: "Kebiasaan hemat energi di rumah dan sekolah.",
+            question:
+              "Tindakan sederhana berikut yang dapat dilakukan siswa kelas 4 untuk ikut mengurangi dampak perubahan iklim adalah ...",
+            options: [
+              "Membiarkan lampu dan AC menyala saat ruangan kosong",
+              "Membuang sampah plastik ke sungai",
+              "Mematikan lampu saat siang hari dan bersepeda atau berjalan kaki ke sekolah yang dekat",
+              "Selalu meminta diantar mobil meski jarak rumah sangat dekat",
+            ],
+            answer: 2,
+            explanation:
+              "Menghemat listrik dan mengurangi penggunaan kendaraan bermotor membantu menekan emisi gas rumah kaca.",
+          },
+        ],
+
+        english: [
+          // UNIT 1: What Are You Doing? (4 Soal)
+          {
+            id: "eng-1",
+            chapter: "Unit 1 • What Are You Doing?",
+            topicLabel: "Unit 1 • Activities (Verb-ing)",
+            visualEmoji: "📚",
+            visualText:
+              "Look at the picture clue: Aisyah is in the library with a book.",
+            question: "Aisyah is in the library. What is she doing?",
+            options: [
+              "She is cooking fried rice",
+              "She is reading a book",
+              "She is sleeping on the bed",
+              "She is playing football",
+            ],
+            answer: 1,
+            explanation:
+              "Di perpustakaan (library), kegiatan yang biasa dilakukan adalah membaca buku ('She is reading a book').",
+          },
+          {
+            id: "eng-2",
+            chapter: "Unit 1 • What Are You Doing?",
+            topicLabel: "Unit 1 • Present Continuous",
+            visualEmoji: "🧹",
+            visualText: "Cici and Made are holding brooms in the classroom.",
+            question:
+              "Cici and Made ... sweeping the classroom floor right now.",
+            options: ["is", "am", "are", "was"],
+            answer: 2,
+            explanation:
+              "Subjek 'Cici and Made' berjumlah dua orang (jamak/they), sehingga pasangan to-be yang tepat adalah 'are'.",
+          },
+          {
+            id: "eng-3",
+            chapter: "Unit 1 • What Are You Doing?",
+            topicLabel: "Unit 1 • School Activities",
+            visualEmoji: "🥪",
+            visualText: "Break time at school! Joshua is hungry.",
+            question:
+              "Joshua is in the canteen. He is ... some snacks and orange juice.",
+            options: ["writing", "buying", "borrowing", "washing"],
+            answer: 1,
+            explanation:
+              "Di kantin (canteen), siswa membeli makanan ringan ('buying some snacks').",
+          },
+          {
+            id: "eng-4",
+            chapter: "Unit 1 • What Are You Doing?",
+            topicLabel: "Unit 1 • Dialogue",
+            visualEmoji: "✍️",
+            visualText: "Teacher: 'What are you doing, Bagas?'",
+            question:
+              "Bagas has a pencil and a notebook. The best answer for Bagas is ...",
+            options: [
+              "I am writing a story",
+              "I am swimming in the pool",
+              "He is cooking soup",
+              "They are watching TV",
+            ],
+            answer: 0,
+            explanation:
+              "Pertanyaan 'What are you doing?' dijawab dengan 'I am + verb-ing'. Karena memegang pensil dan buku, jawabannya 'I am writing a story'.",
+          },
+
+          // UNIT 2: There Are 67 English Books (4 Soal)
+          {
+            id: "eng-5",
+            chapter: "Unit 2 • There Are 67 English Books",
+            topicLabel: "Unit 2 • Numbers 50–100",
+            visualEmoji: "🔢",
+            visualText: "Write the number in English words: 78",
+            question: "How do we say the number '78' in English?",
+            options: [
+              "Sixty-eight",
+              "Seventy-eight",
+              "Eighty-seven",
+              "Seventy-six",
+            ],
+            answer: 1,
+            explanation:
+              "70 dalam bahasa Inggris adalah 'seventy', dan 8 adalah 'eight'. Jadi 78 adalah 'seventy-eight'.",
+          },
+          {
+            id: "eng-6",
+            chapter: "Unit 2 • There Are 67 English Books",
+            topicLabel: "Unit 2 • Math in English",
+            visualEmoji: "➕",
+            visualText: "Calculate carefully: 45 + 22 = ?",
+            question: "Forty-five plus twenty-two equals ...",
+            options: [
+              "Fifty-seven",
+              "Sixty-five",
+              "Sixty-seven",
+              "Seventy-seven",
+            ],
+            answer: 2,
+            explanation:
+              "Forty-five (45) + twenty-two (22) = 67 ('sixty-seven').",
+          },
+          {
+            id: "eng-7",
+            chapter: "Unit 2 • There Are 67 English Books",
+            topicLabel: "Unit 2 • Math in English",
+            visualEmoji: "➖",
+            visualText: "Calculate carefully: 95 - 15 = ?",
+            question: "Ninety-five minus fifteen is ...",
+            options: ["Seventy", "Eighty", "Eighty-five", "Ninety"],
+            answer: 1,
+            explanation:
+              "Ninety-five (95) dikurangi fifteen (15) sama dengan 80 ('eighty').",
+          },
+          {
+            id: "eng-8",
+            chapter: "Unit 2 • There Are 67 English Books",
+            topicLabel: "Unit 2 • Number Order",
+            visualEmoji: "🔢",
+            visualText: "Sequence: 88, ..., 90",
+            question: "The number between eighty-eight and ninety is ...",
+            options: [
+              "Eighty-seven",
+              "Eighty-nine",
+              "Ninety-one",
+              "Seventy-nine",
+            ],
+            answer: 1,
+            explanation:
+              "Angka di antara 88 (eighty-eight) dan 90 (ninety) adalah 89 ('eighty-nine').",
+          },
+
+          // UNIT 3: My Living Room is Beside the Kitchen (4 Soal)
+          {
+            id: "eng-9",
+            chapter: "Unit 3 • Rooms & Prepositions",
+            topicLabel: "Unit 3 • Rooms in a House",
+            visualEmoji: "🚗",
+            visualText: "A room in the house where father parks his car.",
+            question: "Father parks his car and motorcycle in the ...",
+            options: ["Bathroom", "Bedroom", "Garage", "Dining room"],
+            answer: 2,
+            explanation:
+              "Tempat memarkir mobil atau motor di rumah disebut garasi ('garage').",
+          },
+          {
+            id: "eng-10",
+            chapter: "Unit 3 • Rooms & Prepositions",
+            topicLabel: "Unit 3 • Prepositions of Place",
+            visualEmoji: "🏠",
+            visualText: "Denah: [ Bedroom ]  [ Bathroom ]  [ Kitchen ]",
+            question: "Look at the room layout above! Where is the bathroom?",
+            options: [
+              "The bathroom is behind the kitchen",
+              "The bathroom is between the bedroom and the kitchen",
+              "The bathroom is in front of the bedroom",
+              "The bathroom is under the kitchen",
+            ],
+            answer: 1,
+            explanation:
+              "Posisi kamar mandi (bathroom) berada di tengah-tengah antara kamar tidur dan dapur, jadi menggunakan kata depan 'between' (di antara).",
+          },
+          {
+            id: "eng-11",
+            chapter: "Unit 3 • Rooms & Prepositions",
+            topicLabel: "Unit 3 • Prepositions of Place",
+            visualEmoji: "🛋️",
+            visualText: "The living room is right next to the dining room.",
+            question: "'Next to' has the same meaning as ...",
+            options: ["Beside", "Behind", "Under", "In"],
+            answer: 0,
+            explanation:
+              "'Next to' dan 'beside' sama-sama berarti 'di samping / di sebelah'.",
+          },
+          {
+            id: "eng-12",
+            chapter: "Unit 3 • Rooms & Prepositions",
+            topicLabel: "Unit 3 • Room Condition",
+            visualEmoji: "✨",
+            visualText: "Cici sweeps and mops the floor every morning.",
+            question:
+              "The living room has no trash and smells good. The living room is very ...",
+            options: ["dirty", "messy", "clean", "empty"],
+            answer: 2,
+            explanation:
+              "Tidak ada sampah dan wangi berarti ruang tamunya bersih ('clean'). Lawan katanya adalah 'dirty' (kotor).",
+          },
+
+          // UNIT 4: Cici Cooks in the Kitchen (3 Soal)
+          {
+            id: "eng-13",
+            chapter: "Unit 4 • Cici Cooks in the Kitchen",
+            topicLabel: "Unit 4 • Daily Activities at Home",
+            visualEmoji: "🍳",
+            visualText: "Mother prepares breakfast every morning.",
+            question: "Mother ... delicious soup in the kitchen every morning.",
+            options: ["sleeps", "cooks", "studies", "takes a bath"],
+            answer: 1,
+            explanation: "Di dapur (kitchen), ibu memasak sup lezat ('cooks').",
+          },
+          {
+            id: "eng-14",
+            chapter: "Unit 4 • Cici Cooks in the Kitchen",
+            topicLabel: "Unit 4 • Daily Activities at Home",
+            visualEmoji: "🍽️",
+            visualText: "The family gathers around the dining table at 7 PM.",
+            question:
+              "Udin and his family ... dinner together in the dining room.",
+            options: ["eat", "wash", "sleep", "swim"],
+            answer: 0,
+            explanation:
+              "Di ruang makan (dining room), keluarga makan malam bersama ('eat dinner').",
+          },
+          {
+            id: "eng-15",
+            chapter: "Unit 4 • Cici Cooks in the Kitchen",
+            topicLabel: "Unit 4 • Daily Activities at Home",
+            visualEmoji: "🚿",
+            visualText: "Made wants to clean his body after playing football.",
+            question: "Made goes to the bathroom. He ... every afternoon.",
+            options: [
+              "watches TV",
+              "takes a bath",
+              "cooks noodles",
+              "reads a newspaper",
+            ],
+            answer: 1,
+            explanation:
+              "Di kamar mandi (bathroom), kegiatan membersihkan badan adalah mandi ('takes a bath').",
+          },
+
+          // UNIT 5: Where is My Pencil? (4 Soal)
+          {
+            id: "eng-16",
+            chapter: "Unit 5 • Where is My Pencil?",
+            topicLabel: "Unit 5 • Things in the Bedroom",
+            visualEmoji: "🛏️",
+            visualText:
+              "Soft things on the bed to rest your head and hug while sleeping.",
+            question: "On my bed, there are two pillows and a long ...",
+            options: ["stove", "bolster", "television", "dipper"],
+            answer: 1,
+            explanation:
+              "Di atas kasur ada bantal ('pillow') dan guling ('bolster').",
+          },
+          {
+            id: "eng-17",
+            chapter: "Unit 5 • Where is My Pencil?",
+            topicLabel: "Unit 5 • Things in the Bedroom",
+            visualEmoji: "👕",
+            visualText: "A large cupboard used to keep clothes neatly.",
+            question: "Aisyah puts her clean uniforms inside the ...",
+            options: ["wardrobe", "sofa", "frying pan", "plate"],
+            answer: 0,
+            explanation:
+              "Lemari pakaian dalam bahasa Inggris disebut 'wardrobe'.",
+          },
+          {
+            id: "eng-18",
+            chapter: "Unit 5 • Where is My Pencil?",
+            topicLabel: "Unit 5 • Prepositions (in, on, under)",
+            visualEmoji: "✏️",
+            visualText: "The pencil is inside the pencil case.",
+            question: "Where is the pencil? It is ... the pencil case.",
+            options: ["under", "in", "behind", "above"],
+            answer: 1,
+            explanation:
+              "Di dalam kotak pensil menggunakan kata depan 'in' (di dalam).",
+          },
+          {
+            id: "eng-19",
+            chapter: "Unit 5 • Where is My Pencil?",
+            topicLabel: "Unit 5 • Things in the Living Room",
+            visualEmoji: "🕰️",
+            visualText: "It hangs on the wall and shows the time.",
+            question:
+              "There is a round ... on the living room wall. It shows 08.00 o'clock.",
+            options: ["blanket", "clock", "pillow", "towel"],
+            answer: 1,
+            explanation:
+              "Benda yang menunjukkan waktu di dinding adalah jam dinding ('clock').",
+          },
+
+          // UNIT 6: The Stove is in the Kitchen (3 Soal)
+          {
+            id: "eng-20",
+            chapter: "Unit 6 • The Stove is in the Kitchen",
+            topicLabel: "Unit 6 • Kitchen Utensils",
+            visualEmoji: "🍳",
+            visualText: "We use it on the stove to fry eggs or fish.",
+            question: "Mother uses a ... to fry an egg in the kitchen.",
+            options: ["toothbrush", "frying pan", "bolster", "towel"],
+            answer: 1,
+            explanation:
+              "Wajan penggorengan dalam bahasa Inggris disebut 'frying pan'.",
+          },
+          {
+            id: "eng-21",
+            chapter: "Unit 6 • The Stove is in the Kitchen",
+            topicLabel: "Unit 6 • Bathroom Things",
+            visualEmoji: "🪣",
+            visualText:
+              "Used to scoop water from a bucket or tub in the bathroom.",
+            question:
+              "In the bathroom, we can find soap, toothpaste, towel, and a ...",
+            options: ["dipper", "fork", "stove", "sofa"],
+            answer: 0,
+            explanation: "Gayung mandi dalam bahasa Inggris adalah 'dipper'.",
+          },
+          {
+            id: "eng-22",
+            chapter: "Unit 6 • The Stove is in the Kitchen",
+            topicLabel: "Unit 6 • Bathroom Things",
+            visualEmoji: "🪥",
+            visualText: "We brush our teeth twice a day.",
+            question: "To brush our teeth, we need a toothbrush and ...",
+            options: ["soap", "shampoo", "toothpaste", "spoon"],
+            answer: 2,
+            explanation:
+              "Untuk menggosok gigi, kita membutuhkan sikat gigi ('toothbrush') dan pasta gigi/odol ('toothpaste').",
+          },
+
+          // UNIT 7: I Can Make Fried Egg in the Kitchen (3 Soal)
+          {
+            id: "eng-23",
+            chapter: "Unit 7 • I Can Make Fried Egg",
+            topicLabel: "Unit 7 • Expressing Ability (Can)",
+            visualEmoji: "💧",
+            visualText: "Cici knows how to heat water in a kettle.",
+            question:
+              "Cici is in the kitchen. She ... boil water using a kettle.",
+            options: ["can", "can't", "is", "are"],
+            answer: 0,
+            explanation:
+              "Untuk menyatakan kemampuan ('bisa/dapat'), kita menggunakan kata bantu 'can' diikuti kata kerja dasar ('boil').",
+          },
+          {
+            id: "eng-24",
+            chapter: "Unit 7 • I Can Make Fried Egg",
+            topicLabel: "Unit 7 • Can & Can't",
+            visualEmoji: "🛏️",
+            visualText: "Can you fry an egg in the bedroom?",
+            question:
+              "We ... cook fried rice in the bedroom because there is no stove there.",
+            options: ["can", "can't", "do", "are"],
+            answer: 1,
+            explanation:
+              "Kita tidak bisa ('can't') memasak nasi goreng di kamar tidur karena tidak ada kompor di sana.",
+          },
+          {
+            id: "eng-25",
+            chapter: "Unit 7 • I Can Make Fried Egg",
+            topicLabel: "Unit 7 • Kitchen Activities",
+            visualEmoji: "🍽️",
+            visualText: "After eating, the plates and spoons are dirty.",
+            question:
+              "Made helps his mother in the kitchen. He can ... the dirty dishes in the sink.",
+            options: ["wash", "sleep", "kick", "read"],
+            answer: 0,
+            explanation:
+              "Mencuci piring kotor di bak cuci piring adalah 'wash the dirty dishes'.",
+          },
+        ],
+      };
+
+      /* =====================================================================
+           3. STATE MANAGEMENT & LOGIKA APLIKASI
+           ===================================================================== */
+      let shuffleEnabled = true;
+      let currentSubject = "ipas";
+      let activeQuestions = [];
+      let currentQuestionIndex = 0;
+      let userAnswers = []; // Menyimpan indeks jawaban user atau null jika belum dijawab
+      let isGridVisible = false;
+
+      function toggleShuffleOption() {
+        playSound("click");
+        shuffleEnabled = !shuffleEnabled;
+        const sw = document.getElementById("shuffleSwitch");
+        if (shuffleEnabled) {
+          sw.classList.add("active");
+        } else {
+          sw.classList.remove("active");
+        }
+      }
+
+      function shuffleArray(arr) {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function getStudentName() {
+        const raw = document.getElementById("studentNameInput").value.trim();
+        return raw.length > 0 ? raw : "Juara Kelas 4";
+      }
+
+      function switchScreen(screenId) {
+        ["homeView", "quizView", "resultView"].forEach((id) => {
+          document.getElementById(id).classList.add("hidden");
+        });
+        document.getElementById(screenId).classList.remove("hidden");
+
+        const homeBtn = document.getElementById("homeNavBtn");
+        if (screenId === "homeView") {
+          homeBtn.classList.add("hidden");
+        } else {
+          homeBtn.classList.remove("hidden");
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function goHome() {
+        playSound("click");
+        switchScreen("homeView");
+      }
+
+      function startQuiz(subjectKey) {
+        playSound("click");
+        currentSubject = subjectKey;
+        const rawQuestions = QUESTION_BANK[subjectKey];
+        activeQuestions = shuffleEnabled
+          ? shuffleArray(rawQuestions)
+          : [...rawQuestions];
+        currentQuestionIndex = 0;
+        userAnswers = new Array(activeQuestions.length).fill(null);
+
+        // Set Badge Mata Pelajaran & Nama Siswa
+        const pill = document.getElementById("quizSubjectPill");
+        if (subjectKey === "ipas") {
+          pill.className = "subject-pill ipas";
+          pill.textContent = "🌱 IPAS (25 Soal)";
+        } else {
+          pill.className = "subject-pill english";
+          pill.textContent = "🔤 Bahasa Inggris (25 Soal)";
+        }
+        document.getElementById("quizStudentTag").textContent =
+          `👤 ${getStudentName()}`;
+
+        renderNumberGrid();
+        renderCurrentQuestion();
+        switchScreen("quizView");
+      }
+
+      function retrySubject() {
+        startQuiz(currentSubject);
+      }
+
+      /* =====================================================================
+           4. RENDER KUIS & NAVIGASI NOMOR 1-25
+           ===================================================================== */
+      function toggleNumberGrid() {
+        playSound("click");
+        isGridVisible = !isGridVisible;
+        const grid = document.getElementById("questionNumberGrid");
+        const label = document.getElementById("gridToggleLabel");
+        if (isGridVisible) {
+          grid.classList.remove("hidden");
+          label.textContent = "Sembunyikan Nomor Soal";
+        } else {
+          grid.classList.add("hidden");
+          label.textContent = "Tampilkan Nomor Soal (1–25)";
+        }
+      }
+
+      function renderNumberGrid() {
+        const grid = document.getElementById("questionNumberGrid");
+        grid.innerHTML = "";
+        activeQuestions.forEach((q, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = idx + 1;
+          btn.className = "num-btn";
+          if (idx === currentQuestionIndex) btn.classList.add("current");
+
+          const ans = userAnswers[idx];
+          if (ans !== null) {
+            if (ans === q.answer) {
+              btn.classList.add("answered-correct");
+            } else {
+              btn.classList.add("answered-wrong");
+            }
+          }
+
+          btn.onclick = () => {
+            playSound("click");
+            currentQuestionIndex = idx;
+            renderCurrentQuestion();
+            renderNumberGrid();
+          };
+          grid.appendChild(btn);
+        });
+      }
+
+      function updateQuizHeader() {
+        const total = activeQuestions.length;
+        let correctCount = 0;
+        let answeredCount = 0;
+
+        userAnswers.forEach((ans, idx) => {
+          if (ans !== null) {
+            answeredCount++;
+            if (ans === activeQuestions[idx].answer) correctCount++;
+          }
+        });
+
+        document.getElementById("liveScore").textContent = correctCount * 4;
+        document.getElementById("quizCounterText").textContent =
+          `${currentQuestionIndex + 1} / ${total}`;
+        const pct = Math.max((answeredCount / total) * 100, 4);
+        document.getElementById("quizProgressFill").style.width = `${pct}%`;
+      }
+
+      function renderCurrentQuestion() {
+        updateQuizHeader();
+        const q = activeQuestions[currentQuestionIndex];
+        const existingAnswer = userAnswers[currentQuestionIndex];
+
+        // Animasi ulang kartu soal
+        const qCard = document.getElementById("questionCard");
+        qCard.classList.remove("animate-pop");
+        void qCard.offsetWidth;
+        qCard.classList.add("animate-pop");
+
+        document.getElementById("questionTopicBadge").textContent =
+          q.topicLabel;
+
+        // Visual pendukung
+        const visualBox = document.getElementById("questionVisualBox");
+        if (q.visualText) {
+          document.getElementById("questionVisualEmoji").textContent =
+            q.visualEmoji || "📌";
+          document.getElementById("questionVisualText").textContent =
+            q.visualText;
+          visualBox.classList.remove("hidden");
+        } else {
+          visualBox.classList.add("hidden");
+        }
+
+        document.getElementById("questionText").textContent =
+          `${currentQuestionIndex + 1}. ${q.question}`;
+
+        // Render 4 Pilihan Jawaban
+        const container = document.getElementById("optionsContainer");
+        container.innerHTML = "";
+        const letters = ["A", "B", "C", "D"];
+
+        q.options.forEach((optText, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-btn btn-3d";
+
+          const letterSpan = document.createElement("span");
+          letterSpan.className = "option-letter";
+          letterSpan.textContent = letters[idx];
+
+          const textSpan = document.createElement("span");
+          textSpan.className = "option-text";
+          textSpan.textContent = optText;
+
+          btn.appendChild(letterSpan);
+          btn.appendChild(textSpan);
+
+          if (existingAnswer !== null) {
+            btn.disabled = true;
+            if (idx === q.answer) {
+              btn.classList.add("opt-correct");
+              letterSpan.textContent = "✓";
+            } else if (idx === existingAnswer) {
+              btn.classList.add("opt-wrong");
+              letterSpan.textContent = "✕";
+            } else {
+              btn.classList.add("opt-dimmed");
+            }
+          } else {
+            btn.onclick = () => handleAnswerSelect(idx);
+          }
+
+          container.appendChild(btn);
+        });
+
+        // Tampilkan atau sembunyikan kotak pembahasan
+        const feedbackCard = document.getElementById("feedbackCard");
+        if (existingAnswer !== null) {
+          showFeedbackBox(existingAnswer === q.answer, q.explanation, false);
+        } else {
+          feedbackCard.classList.add("hidden");
+        }
+      }
+
+      function handleAnswerSelect(selectedIndex) {
+        if (userAnswers[currentQuestionIndex] !== null) return;
+
+        userAnswers[currentQuestionIndex] = selectedIndex;
+        const q = activeQuestions[currentQuestionIndex];
+        const isCorrect = selectedIndex === q.answer;
+
+        if (isCorrect) {
+          playSound("correct");
+        } else {
+          playSound("wrong");
+        }
+
+        renderCurrentQuestion();
+        renderNumberGrid();
+
+        // Tambahkan efek getar jika salah
+        if (!isCorrect) {
+          const wrongBtn = document.querySelector(".opt-wrong");
+          if (wrongBtn) wrongBtn.classList.add("animate-shake");
+        }
+
+        showFeedbackBox(isCorrect, q.explanation, true);
+      }
+
+      function showFeedbackBox(isCorrect, explanation, shouldScroll) {
+        const feedbackCard = document.getElementById("feedbackCard");
+        const feedbackEmoji = document.getElementById("feedbackEmoji");
+        const feedbackTitle = document.getElementById("feedbackTitle");
+        const feedbackSub = document.getElementById("feedbackSub");
+
+        feedbackCard.classList.remove("hidden", "wrong-state", "animate-pop");
+        void feedbackCard.offsetWidth;
+        feedbackCard.classList.add("animate-pop");
+
+        if (isCorrect) {
+          feedbackEmoji.textContent = "🎉";
+          feedbackTitle.textContent = "Hebat! Jawabanmu Benar!";
+          feedbackSub.textContent = "Kamu mendapatkan +4 poin!";
+        } else {
+          feedbackCard.classList.add("wrong-state");
+          feedbackEmoji.textContent = "💪";
+          feedbackTitle.textContent = "Ups, Kurang Tepat!";
+          feedbackSub.textContent =
+            "Yuk baca pembahasannya di bawah ini agar makin paham!";
+        }
+
+        document.getElementById("explanationText").textContent = explanation;
+
+        // Cek apakah semua soal sudah dijawab atau ini soal terakhir
+        const isLastQuestion =
+          currentQuestionIndex === activeQuestions.length - 1;
+        const nextBtnLabel = document.getElementById("nextBtnLabel");
+        nextBtnLabel.textContent = isLastQuestion
+          ? "Lihat Rapor Hasil"
+          : "Soal Berikutnya";
+
+        if (shouldScroll) {
+          setTimeout(() => {
+            feedbackCard.scrollIntoView({
+              behavior: "smooth",
+              block: "nearest",
+            });
+          }, 80);
+        }
+      }
+
+      function goToNextQuestion() {
+        playSound("click");
+        if (currentQuestionIndex < activeQuestions.length - 1) {
+          currentQuestionIndex++;
+          renderCurrentQuestion();
+          renderNumberGrid();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else {
+          // Cek apakah masih ada soal yang belum dijawab
+          const firstUnanswered = userAnswers.indexOf(null);
+          if (firstUnanswered !== -1) {
+            currentQuestionIndex = firstUnanswered;
+            renderCurrentQuestion();
+            renderNumberGrid();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else {
+            renderResultScreen();
+          }
+        }
+      }
+
+      /* =====================================================================
+           5. RAPOR HASIL & ANALISIS PER BAB / UNIT
+           ===================================================================== */
+      function renderResultScreen() {
+        const total = activeQuestions.length;
+        let correctCount = 0;
+
+        // Hitung per bab/unit
+        const chapterStats = {};
+
+        activeQuestions.forEach((q, idx) => {
+          if (!chapterStats[q.chapter]) {
+            chapterStats[q.chapter] = { correct: 0, total: 0 };
+          }
+          chapterStats[q.chapter].total++;
+
+          if (userAnswers[idx] === q.answer) {
+            correctCount++;
+            chapterStats[q.chapter].correct++;
+          }
+        });
+
+        const wrongCount = total - correctCount;
+        const finalScore = correctCount * 4;
+        const studentName = getStudentName();
+
+        document.getElementById("resultStudentName").textContent =
+          `Selamat, ${studentName}!`;
+        document.getElementById("resultSubjectLabel").textContent =
+          currentSubject === "ipas"
+            ? "Mata Pelajaran: IPAS • Semester 1 (25 Soal)"
+            : "Mata Pelajaran: Bahasa Inggris • Semester 1 (25 Soal)";
+
+        document.getElementById("resultFinalScore").textContent = finalScore;
+        document.getElementById("resultCorrectCount").textContent =
+          correctCount;
+        document.getElementById("resultWrongCount").textContent = wrongCount;
+
+        const trophy = document.getElementById("resultTrophy");
+        const predicate = document.getElementById("resultPredicate");
+        const message = document.getElementById("resultMessage");
+
+        if (finalScore >= 92) {
+          trophy.textContent = "👑";
+          predicate.textContent = "🌟 Predikat: Istimewa (Bintang Emas)";
+          message.textContent =
+            "Luar biasa! Pemahamanmu sangat mengagumkan. Kamu sudah sangat siap menghadapi UAS Semester 1!";
+        } else if (finalScore >= 80) {
+          trophy.textContent = "🏆";
+          predicate.textContent = "🎉 Predikat: Sangat Baik";
+          message.textContent =
+            "Hebat sekali! Nilaimu sudah melampaui target. Pertahankan ketelitianmu saat ujian nanti ya!";
+        } else if (finalScore >= 64) {
+          trophy.textContent = "👍";
+          predicate.textContent = "✨ Predikat: Baik (Terus Berlatih)";
+          message.textContent =
+            "Bagus! Sebagian besar materi sudah kamu pahami. Perhatikan rekap bab di bawah untuk mengulang materi yang masih keliru.";
+        } else {
+          trophy.textContent = "🚀";
+          predicate.textContent = "💪 Predikat: Semangat Belajar Lagi";
+          message.textContent =
+            "Jangan menyerah! Coba ulangi latihan dan baca setiap pembahasan dengan teliti agar nilaimu meningkat pesat.";
+        }
+
+        // Render Rekap Per Bab / Unit
+        const breakdownContainer = document.getElementById(
+          "topicBreakdownContainer",
+        );
+        breakdownContainer.innerHTML = "";
+
+        Object.keys(chapterStats).forEach((chapName) => {
+          const stat = chapterStats[chapName];
+          const pct = Math.round((stat.correct / stat.total) * 100);
+          let barColor = "#10B981"; // hijau
+          if (pct < 60)
+            barColor = "#F43F5E"; // merah
+          else if (pct < 80) barColor = "#F59E0B"; // kuning/oranye
+
+          const row = document.createElement("div");
+          row.className = "topic-row";
+          row.innerHTML = `
+                    <div class="topic-row-header">
+                        <span>${chapName}</span>
+                        <span>${stat.correct} / ${stat.total} benar (${pct}%)</span>
+                    </div>
+                    <div class="topic-bar-bg">
+                        <div class="topic-bar-fill" style="width: ${pct}%; background-color: ${barColor};"></div>
+                    </div>
+                `;
+          breakdownContainer.appendChild(row);
+        });
+
+        switchScreen("resultView");
+        playSound("celebrate");
+
+        if (finalScore >= 80) {
+          launchConfetti();
+        }
+      }
+
+      /* =====================================================================
+           6. ANIMASI KONFETI MANDIRI (CANVAS)
+           ===================================================================== */
+      function launchConfetti() {
+        const canvas = document.getElementById("confettiCanvas");
+        const ctx = canvas.getContext("2d");
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const colors = [
+          "#FACC15",
+          "#10B981",
+          "#0284C7",
+          "#F43F5E",
+          "#FB923C",
+          "#A855F7",
+        ];
+        const pieces = [];
+
+        for (let i = 0; i < 120; i++) {
+          pieces.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height - canvas.height,
+            w: Math.random() * 10 + 6,
+            h: Math.random() * 6 + 4,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            speedY: Math.random() * 3 + 2.5,
+            speedX: Math.random() * 2 - 1,
+            angle: Math.random() * 360,
+            spin: Math.random() * 6 - 3,
+          });
+        }
+
+        let frame = 0;
+        function animate() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          pieces.forEach((p) => {
+            p.y += p.speedY;
+            p.x += p.speedX;
+            p.angle += p.spin;
+
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate((p.angle * Math.PI) / 180);
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+            ctx.restore();
+          });
+
+          frame++;
+          if (frame < 190) {
+            requestAnimationFrame(animate);
+          } else {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+          }
+        }
+        animate();
+      }
+    </script>
+  </body>
+</html>
